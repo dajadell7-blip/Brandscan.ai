@@ -72,7 +72,12 @@ def call_claude(prompt: str, retries: int = 3) -> str:
                 system=SYSTEM_PROMPT,
                 messages=[{"role": "user", "content": prompt}]
             )
-            return message.content[0].text.strip()
+            # Newer models may return a thinking block before the answer,
+            # so join only the blocks that actually contain text.
+            return "".join(
+                block.text for block in message.content
+                if getattr(block, "type", None) == "text"
+            ).strip()
         except anthropic.APIStatusError as e:
             if e.status_code in (529, 503) and attempt < retries - 1:
                 print(f"Claude overloaded — retrying in {delay:.0f}s (attempt {attempt+1}/{retries})")
