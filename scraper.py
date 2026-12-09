@@ -59,7 +59,15 @@ def get_pagespeed_score(url):
         'category': ['performance', 'seo', 'accessibility', 'best-practices']
     }
     try:
-        response = requests.get(api_url, params=params, timeout=30)
+        # Large sites (e.g. dell.com) can take a long time to audit, so allow
+        # up to 60s and retry once on a timeout before giving up.
+        for attempt in range(2):
+            try:
+                response = requests.get(api_url, params=params, timeout=60)
+                break
+            except requests.exceptions.Timeout:
+                if attempt == 1:
+                    raise
         data = response.json()
         categories = data.get('lighthouseResult', {}).get('categories', {})
         performance = round(categories.get('performance', {}).get('score', 0) * 100)
