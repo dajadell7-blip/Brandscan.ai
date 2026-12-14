@@ -2,7 +2,7 @@
 
 **Free AI-powered SEO brand analysis — Fortune 500 clarity for any business.**
 
-Built and deployed solo by [Daja Dowdell](https://github.com/dajadell7-blip) while finishing a CS degree.
+Built and deployed solo by [Daja Dowdell](https://github.com/dajadell7-blip) while finishing an MIS degree.
 
 🔗 **Live:** [brandscan.ai](https://brandscan.ai)
 
