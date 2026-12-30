@@ -1,8 +1,6 @@
 # BrandScan AI
 
-**Free AI-powered SEO brand analysis — Fortune 500 clarity for any business.**
-
-Built and deployed solo by [Daja Dowdell](https://github.com/dajadell7-blip) while finishing an MIS degree.
+**Free AI-powered SEO brand analysis**
 
 🔗 **Live:** [brandscan.ai](https://brandscan.ai)
 
@@ -12,7 +10,7 @@ Built and deployed solo by [Daja Dowdell](https://github.com/dajadell7-blip) whi
 
 I kept seeing the same gap: small businesses and independent brands have no real way to know if their site is showing up online. Tools like Ahrefs and SEMrush cost $500/month and require a marketing background to interpret. Free alternatives give you one number and a wall of jargon.
 
-I wanted to build something that gave any business owner — not just SEO professionals — a clear, actionable picture of their brand's digital presence. No account. No credit card. Just paste your URL.
+I wanted to build something that gave any business owner a clear and actionable picture of their brand's digital presence. No account. No credit card. Just paste your URL.
 
 BrandScan AI is the result: a tool that runs real SEO checks, pulls live PageSpeed data from Google, and uses Claude AI to synthesize everything into plain-English recommendations with actual next steps.
 
@@ -127,4 +125,4 @@ The whole point is zero friction. The target user is a business owner, not a dev
 ## Author
 
 **Daja Dowdell** — developer & designer  
-CS graduate (May 2027) · [github.com/dajadell7-blip](https://github.com/dajadell7-blip) · [dajadell7@gmail.com](mailto:dajadell7@gmail.com)
+ [github.com/dajadell7-blip](https://github.com/dajadell7-blip) · [dajadell7@gmail.com](mailto:dajadell7@gmail.com)
